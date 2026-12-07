@@ -21,16 +21,6 @@ protect a key in a deployed application.
 - Read article descriptions, images, dates, and links to the original stories.
 - See loading, error, and no-results messages.
 
-## Screenshots
-
-### Desktop
-
-![DailyNews desktop screenshot](./screenshots/dailynews-desktop.png)
-
-### Mobile
-
-![DailyNews mobile screenshot](./screenshots/dailynews-mobile.png)
-
 ## NewsAPI free-plan limits
 
 The NewsAPI Developer plan is for development and testing. It currently allows
